@@ -1,0 +1,144 @@
+{
+  "last_updated": "2025-11-22T22:39:12.034621",
+  "assets": {
+    "stocks": {
+      "name": "股票",
+      "total": 488961.68,
+      "a_shares": {
+        "name": "A股",
+        "items": [
+          {
+            "name": "同花顺",
+            "value": 70000,
+            "quantity": 1,
+            "description": "",
+            "added_date": "2025-11-22T14:31:46.980Z"
+          }
+        ],
+        "total": 70000
+      },
+      "hk_stocks": {
+        "name": "港股",
+        "items": [
+          {
+            "name": "富途牛牛",
+            "value": 43118.8,
+            "quantity": 1,
+            "description": "",
+            "added_date": "2025-11-22T14:32:46.604Z"
+          },
+          {
+            "name": "长桥",
+            "value": 375842.88,
+            "quantity": 1,
+            "description": "",
+            "added_date": "2025-11-22T14:33:33.861Z"
+          }
+        ],
+        "total": 418961.68
+      },
+      "us_stocks": {
+        "name": "美股",
+        "items": [],
+        "total": 0
+      }
+    },
+    "funds": {
+      "name": "基金",
+      "total": 116169.24,
+      "equity_funds": {
+        "name": "股票型基金",
+        "items": [
+          {
+            "name": "支付宝",
+            "value": 6169.24,
+            "quantity": 1,
+            "description": "",
+            "added_date": "2025-11-22T14:35:05.206Z"
+          }
+        ],
+        "total": 6169.24
+      },
+      "bond_funds": {
+        "name": "债券型基金",
+        "items": [
+          {
+            "name": "同花顺基金",
+            "value": 110000,
+            "quantity": 1,
+            "description": "",
+            "added_date": "2025-11-22T14:32:15.083Z"
+          }
+        ],
+        "total": 110000
+      },
+      "money_market_funds": {
+        "name": "货币市场基金",
+        "items": [],
+        "total": 0
+      }
+    },
+    "bank_deposits": {
+      "name": "银行存款",
+      "items": [
+        {
+          "name": "招商银行",
+          "value": 13178.14,
+          "quantity": 1,
+          "description": "招商银行存款",
+          "added_date": "2025-11-22T14:17:08.843Z"
+        },
+        {
+          "name": "民生银行",
+          "value": 41206.31,
+          "quantity": 1,
+          "description": "民生银行存款",
+          "added_date": "2025-11-22T14:17:49.242Z"
+        },
+        {
+          "name": "民生银行香港",
+          "value": 3270.2,
+          "quantity": 1,
+          "description": "民生银行香港",
+          "added_date": "2025-11-22T14:18:29.002Z"
+        },
+        {
+          "name": "中国银行",
+          "value": 175959.12,
+          "quantity": 1,
+          "description": "中国银行存款",
+          "added_date": "2025-11-22T14:31:07.595Z"
+        }
+      ],
+      "total": 233613.77
+    },
+    "other": {
+      "name": "其他资产",
+      "items": [
+        {
+          "name": "微信",
+          "value": 15006.43,
+          "quantity": 1,
+          "description": "",
+          "added_date": "2025-11-22T14:35:31.462Z"
+        },
+        {
+          "name": "公积金上海",
+          "value": 72771,
+          "quantity": 1,
+          "description": "",
+          "added_date": "2025-11-22T14:37:39.120Z"
+        },
+        {
+          "name": "公积金广州",
+          "value": 64841.31,
+          "quantity": 1,
+          "description": "",
+          "added_date": "2025-11-22T14:39:12.032Z"
+        }
+      ],
+      "total": 152618.74
+    }
+  },
+  "total_net_worth": 991363.43
+}
